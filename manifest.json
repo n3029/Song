@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Music Recommendation Blocker",
+  "version": "1.0",
+  "description": "Hides song and music video recommendations on YouTube.",
+  "content_scripts": [
+    {
+      "matches": ["*://www.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
